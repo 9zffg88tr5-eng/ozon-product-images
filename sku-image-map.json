@@ -1,0 +1,41 @@
+[
+  {
+    "sku": "261128-Cream-78*37*20.5",
+    "color": "麦丁米",
+    "main": "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Cream/01.jpg",
+    "additional": [
+      "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Cream/02.jpg",
+      "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Cream/03.jpg",
+      "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Cream/04.jpg",
+      "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Cream/05.jpg",
+      "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Cream/06.jpg"
+    ],
+    "color_sample": "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Cream/04.jpg"
+  },
+  {
+    "sku": "261128-Khaki-78*37*20.5",
+    "color": "卡其色",
+    "main": "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Khaki/01.jpg",
+    "additional": [
+      "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Khaki/02.jpg",
+      "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Khaki/03.jpg",
+      "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Khaki/04.jpg",
+      "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Khaki/05.jpg",
+      "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Khaki/06.jpg"
+    ],
+    "color_sample": "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Khaki/04.jpg"
+  },
+  {
+    "sku": "261128-Gray-78*37*20.5",
+    "color": "高级灰",
+    "main": "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Gray/01.jpg",
+    "additional": [
+      "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Gray/02.jpg",
+      "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Gray/03.jpg",
+      "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Gray/04.jpg",
+      "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Gray/05.jpg",
+      "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Gray/06.jpg"
+    ],
+    "color_sample": "https://raw.githubusercontent.com/9zffg88tr5-eng/ozon-product-images/9afac782b1e4da67e6b488fafe2089db00f79f66/images/Gray/04.jpg"
+  }
+]
